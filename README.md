@@ -3,7 +3,7 @@
 ## 📊 Overview
 This Power BI dashboard provides a comprehensive overview of **The Plant Co.** sales and profitability performance across key markets and time periods. It enables users to track progress, compare performance to previous years, and analyze profitability and quantity metrics at multiple levels.
 
-![Alt text](Capture.png)
+![Alt text](/Capture.PNG)
 ---
 
 ## 🧭 Key Metrics Displayed
